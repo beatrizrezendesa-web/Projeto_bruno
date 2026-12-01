@@ -9,7 +9,6 @@ services:
     ports:
       - "${MYSQL_PORT:-3306}:3306"
     volumes:
-      - jvolumes:
         - jbmodas-data-v2:/var/lib/mysql
     healthcheck:
       test:
